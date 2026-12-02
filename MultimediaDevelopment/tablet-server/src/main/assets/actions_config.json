@@ -1,0 +1,445 @@
+{
+  "schemaVersion": "1.1",
+  "hardwareTarget": {
+    "soc": "ac8257",
+    "device": "ac8257_demo",
+    "androidVersion": "Android 9 (API 28) — userdebug",
+    "resolution": "1920x720 (density 160, RAM 3.8 GB)",
+    "simbaPackages": [
+      "com.simba.aircondition",
+      "com.simba.vehiclesettings",
+      "com.simba.media",
+      "com.simba.dialer",
+      "com.swag.settingsshortcut",
+      "fr.coolray.button"
+    ]
+  },
+  "vehicleProfile": {
+    "id": "geely-coolray-supermax-2025-2026",
+    "brand": "Geely",
+    "model": "Coolray Super Max",
+    "trim": "SX11 / ac8257_demo (2025-2026)",
+    "year": "2025-2026",
+    "screenResolution": "1920x720",
+    "androidVersion": "Android 9 (API 28)",
+    "headUnitCode": "ac8257 / Simba SuperMax"
+  },
+  "supportedBrands": [
+    "Geely",
+    "Changan",
+    "Jetour"
+  ],
+  "windowPresetsPercent": [
+    30,
+    60,
+    95
+  ],
+  "serverConfig": {
+    "port": 8765,
+    "serviceName": "MultimediaDevHeadUnit",
+    "serviceType": "_multimediadev._tcp."
+  },
+  "customAppShortcut": {
+    "label": "Waze Navigation",
+    "packageName": "com.waze"
+  },
+  "actions": [
+    {
+      "id": "OPEN_SETTINGS",
+      "labels": {
+        "fr": "Ouvrir les paramètres",
+        "en": "Open Settings",
+        "ar": "فتح الإعدادات"
+      },
+      "stability": "STABLE_V1",
+      "strategies": [
+        "INTENT",
+        "SHELL"
+      ],
+      "targetPackage": "com.android.settings",
+      "targetActivity": "com.android.settings.Settings",
+      "uiResourceId": null,
+      "uiText": null,
+      "tapCoordinates": null,
+      "shellCommand": "am start -a android.settings.SETTINGS",
+      "broadcastAction": null,
+      "requiresPrivilegeNote": null,
+      "enabled": true
+    },
+    {
+      "id": "OPEN_CLIMATE",
+      "labels": {
+        "fr": "Ouvrir l’écran climatisation (Simba)",
+        "en": "Open Climate Screen (Simba)",
+        "ar": "فتح شاشة التكييف"
+      },
+      "stability": "STABLE_V1",
+      "strategies": [
+        "INTENT",
+        "ACCESSIBILITY",
+        "UI_AUTOMATOR"
+      ],
+      "targetPackage": "com.simba.aircondition",
+      "targetActivity": null,
+      "uiResourceId": "com.simba.aircondition:id/root_hvac",
+      "uiText": "Climatisation",
+      "tapCoordinates": {
+        "x": 480,
+        "y": 660
+      },
+      "shellCommand": null,
+      "broadcastAction": null,
+      "requiresPrivilegeNote": null,
+      "enabled": true
+    },
+    {
+      "id": "OPEN_VEHICLE_SETTINGS",
+      "labels": {
+        "fr": "Ouvrir réglages véhicule (Simba)",
+        "en": "Open Vehicle Settings (Simba)",
+        "ar": "فتح إعدادات السيارة"
+      },
+      "stability": "STABLE_V1",
+      "strategies": [
+        "INTENT",
+        "ACCESSIBILITY"
+      ],
+      "targetPackage": "com.simba.vehiclesettings",
+      "targetActivity": null,
+      "uiResourceId": null,
+      "uiText": null,
+      "tapCoordinates": null,
+      "shellCommand": null,
+      "broadcastAction": null,
+      "requiresPrivilegeNote": null,
+      "enabled": true
+    },
+    {
+      "id": "INSPECT_SCREEN_UI",
+      "labels": {
+        "fr": "Lire l’écran courant (UI)",
+        "en": "Read Current Screen (UI)",
+        "ar": "قراءة عناصر الشاشة الحالية"
+      },
+      "stability": "STABLE_V1",
+      "strategies": [
+        "ACCESSIBILITY",
+        "UI_AUTOMATOR"
+      ],
+      "targetPackage": null,
+      "targetActivity": null,
+      "uiResourceId": null,
+      "uiText": null,
+      "tapCoordinates": null,
+      "shellCommand": null,
+      "broadcastAction": null,
+      "requiresPrivilegeNote": null,
+      "enabled": true
+    },
+    {
+      "id": "LAUNCH_APP",
+      "labels": {
+        "fr": "Lancer raccourci app",
+        "en": "Launch App Shortcut",
+        "ar": "تشغيل التطبيق المختار"
+      },
+      "stability": "STABLE_V1",
+      "strategies": [
+        "INTENT",
+        "SHELL"
+      ],
+      "targetPackage": "com.waze",
+      "targetActivity": null,
+      "uiResourceId": null,
+      "uiText": null,
+      "tapCoordinates": null,
+      "shellCommand": null,
+      "broadcastAction": null,
+      "requiresPrivilegeNote": null,
+      "enabled": true
+    },
+    {
+      "id": "TEST_ACTION",
+      "labels": {
+        "fr": "Exécuter action de test",
+        "en": "Run Safe Test Action",
+        "ar": "تنفيذ إجراء اختباري"
+      },
+      "stability": "STABLE_V1",
+      "strategies": [
+        "INTENT",
+        "ACCESSIBILITY"
+      ],
+      "targetPackage": null,
+      "targetActivity": null,
+      "uiResourceId": null,
+      "uiText": null,
+      "tapCoordinates": null,
+      "shellCommand": null,
+      "broadcastAction": null,
+      "requiresPrivilegeNote": null,
+      "enabled": true
+    },
+    {
+      "id": "AC_ON",
+      "labels": {
+        "fr": "Climatisation ON",
+        "en": "Climate AC ON",
+        "ar": "تشغيل التكييف ON"
+      },
+      "stability": "EXPERIMENTAL_V2",
+      "strategies": [
+        "ACCESSIBILITY",
+        "UI_AUTOMATOR",
+        "BROADCAST"
+      ],
+      "targetPackage": "com.simba.aircondition",
+      "targetActivity": null,
+      "uiResourceId": "com.simba.aircondition:id/btn_ac",
+      "uiText": "A/C",
+      "tapCoordinates": {
+        "x": 260,
+        "y": 540
+      },
+      "shellCommand": null,
+      "broadcastAction": null,
+      "requiresPrivilegeNote": "Nécessite uiautomator dump sur com.simba.aircondition (SuperMax ac8257) pour confirmer le resource-id exact.",
+      "enabled": true
+    },
+    {
+      "id": "AC_OFF",
+      "labels": {
+        "fr": "Climatisation OFF",
+        "en": "Climate AC OFF",
+        "ar": "إيقاف التكييف OFF"
+      },
+      "stability": "EXPERIMENTAL_V2",
+      "strategies": [
+        "ACCESSIBILITY",
+        "UI_AUTOMATOR"
+      ],
+      "targetPackage": "com.simba.aircondition",
+      "targetActivity": null,
+      "uiResourceId": "com.simba.aircondition:id/btn_off",
+      "uiText": "OFF",
+      "tapCoordinates": {
+        "x": 260,
+        "y": 540
+      },
+      "shellCommand": null,
+      "broadcastAction": null,
+      "requiresPrivilegeNote": "Nécessite vérification de l’état courant du bouton sur com.simba.aircondition.",
+      "enabled": true
+    },
+    {
+      "id": "TEMP_UP",
+      "labels": {
+        "fr": "Température +",
+        "en": "Temperature +",
+        "ar": "رفع الحرارة +"
+      },
+      "stability": "EXPERIMENTAL_V2",
+      "strategies": [
+        "ACCESSIBILITY",
+        "UI_AUTOMATOR"
+      ],
+      "targetPackage": "com.simba.aircondition",
+      "targetActivity": null,
+      "uiResourceId": "com.simba.aircondition:id/btn_temp_up",
+      "uiText": null,
+      "tapCoordinates": {
+        "x": 410,
+        "y": 320
+      },
+      "shellCommand": null,
+      "broadcastAction": null,
+      "requiresPrivilegeNote": "Coordonnées calibrées 1920x720 (à vérifier via uiautomator dump).",
+      "enabled": true
+    },
+    {
+      "id": "TEMP_DOWN",
+      "labels": {
+        "fr": "Température -",
+        "en": "Temperature -",
+        "ar": "خفض الحرارة -"
+      },
+      "stability": "EXPERIMENTAL_V2",
+      "strategies": [
+        "ACCESSIBILITY",
+        "UI_AUTOMATOR"
+      ],
+      "targetPackage": "com.simba.aircondition",
+      "targetActivity": null,
+      "uiResourceId": "com.simba.aircondition:id/btn_temp_down",
+      "uiText": null,
+      "tapCoordinates": {
+        "x": 410,
+        "y": 430
+      },
+      "shellCommand": null,
+      "broadcastAction": null,
+      "requiresPrivilegeNote": "Coordonnées calibrées 1920x720 (à vérifier via uiautomator dump).",
+      "enabled": true
+    },
+    {
+      "id": "FAN_UP",
+      "labels": {
+        "fr": "Ventilation +",
+        "en": "Fan Speed +",
+        "ar": "زيادة المروحة +"
+      },
+      "stability": "EXPERIMENTAL_V2",
+      "strategies": [
+        "ACCESSIBILITY",
+        "UI_AUTOMATOR"
+      ],
+      "targetPackage": "com.simba.aircondition",
+      "targetActivity": null,
+      "uiResourceId": "com.simba.aircondition:id/btn_fan_up",
+      "uiText": null,
+      "tapCoordinates": {
+        "x": 980,
+        "y": 520
+      },
+      "shellCommand": null,
+      "broadcastAction": null,
+      "requiresPrivilegeNote": null,
+      "enabled": true
+    },
+    {
+      "id": "FAN_DOWN",
+      "labels": {
+        "fr": "Ventilation -",
+        "en": "Fan Speed -",
+        "ar": "تقليل المروحة -"
+      },
+      "stability": "EXPERIMENTAL_V2",
+      "strategies": [
+        "ACCESSIBILITY",
+        "UI_AUTOMATOR"
+      ],
+      "targetPackage": "com.simba.aircondition",
+      "targetActivity": null,
+      "uiResourceId": "com.simba.aircondition:id/btn_fan_down",
+      "uiText": null,
+      "tapCoordinates": {
+        "x": 740,
+        "y": 520
+      },
+      "shellCommand": null,
+      "broadcastAction": null,
+      "requiresPrivilegeNote": null,
+      "enabled": true
+    },
+    {
+      "id": "WINDOW_CONTROL",
+      "labels": {
+        "fr": "Contrôle vitre (30% / 60% / 95% / Monter / Descendre)",
+        "en": "Window control (30% / 60% / 95% / Up / Down)",
+        "ar": "التحكم بالنافذة (30% / 60% / 95%)"
+      },
+      "stability": "EXPERIMENTAL_V2",
+      "strategies": [
+        "ACCESSIBILITY",
+        "BROADCAST"
+      ],
+      "targetPackage": "com.simba.vehiclesettings",
+      "targetActivity": null,
+      "uiResourceId": "com.simba.vehiclesettings:id/window_control",
+      "uiText": null,
+      "tapCoordinates": null,
+      "shellCommand": null,
+      "broadcastAction": null,
+      "requiresPrivilegeNote": "Ouverture à 30%, 60% ou 95% dépend des contrôles exposés dans com.simba.vehiclesettings ou d’un module CAN.",
+      "enabled": true
+    },
+    {
+      "id": "IGNITION_ACC",
+      "labels": {
+        "fr": "Mettre contact position ACC",
+        "en": "Set Ignition ACC",
+        "ar": "وضع التشغيل ACC"
+      },
+      "stability": "EXPERIMENTAL_V2",
+      "strategies": [
+        "BROADCAST"
+      ],
+      "targetPackage": null,
+      "targetActivity": null,
+      "uiResourceId": null,
+      "uiText": null,
+      "tapCoordinates": null,
+      "shellCommand": null,
+      "broadcastAction": null,
+      "requiresPrivilegeNote": "PRIVILÈGE SYSTÈME / MCU : non accessible via UI standard sans passerelle matérielle ou SDK constructeur.",
+      "enabled": true
+    },
+    {
+      "id": "ENGINE_START",
+      "labels": {
+        "fr": "Mettre le moteur en marche",
+        "en": "Start Engine",
+        "ar": "تشغيل المحرك"
+      },
+      "stability": "EXPERIMENTAL_V2",
+      "strategies": [
+        "BROADCAST"
+      ],
+      "targetPackage": null,
+      "targetActivity": null,
+      "uiResourceId": null,
+      "uiText": null,
+      "tapCoordinates": null,
+      "shellCommand": null,
+      "broadcastAction": null,
+      "requiresPrivilegeNote": "ACTION CRITIQUE SÉCURITÉ : bloquée par Android standard. Nécessite module T-Box / démarreur homologué.",
+      "enabled": false
+    },
+    {
+      "id": "DOME_LIGHT_TOGGLE",
+      "labels": {
+        "fr": "Lumière de plafonnier",
+        "en": "Ceiling Dome Light",
+        "ar": "إضاءة السقف"
+      },
+      "stability": "EXPERIMENTAL_V2",
+      "strategies": [
+        "ACCESSIBILITY",
+        "UI_AUTOMATOR"
+      ],
+      "targetPackage": "com.simba.vehiclesettings",
+      "targetActivity": null,
+      "uiResourceId": "com.simba.vehiclesettings:id/switch_dome_light",
+      "uiText": "Dome Light",
+      "tapCoordinates": {
+        "x": 1220,
+        "y": 280
+      },
+      "shellCommand": null,
+      "broadcastAction": null,
+      "requiresPrivilegeNote": "Possible uniquement si un interrupteur existe dans com.simba.vehiclesettings.",
+      "enabled": true
+    },
+    {
+      "id": "GPS_LOCATE",
+      "labels": {
+        "fr": "Localiser la voiture (Google Maps)",
+        "en": "Locate Car (Google Maps)",
+        "ar": "تحديد موقع السيارة على الخريطة"
+      },
+      "stability": "EXPERIMENTAL_V2",
+      "strategies": [
+        "INTENT"
+      ],
+      "targetPackage": "com.google.android.apps.maps",
+      "targetActivity": null,
+      "uiResourceId": null,
+      "uiText": null,
+      "tapCoordinates": null,
+      "shellCommand": null,
+      "broadcastAction": null,
+      "requiresPrivilegeNote": "Traceur GPS autonome hors Wi-Fi + ouverture directe dans l’application Google Maps du téléphone.",
+      "enabled": true
+    }
+  ]
+}

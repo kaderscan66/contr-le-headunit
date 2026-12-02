@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">Permet à Multimedia development de lire l interface de la tablette auto et de simuler des appuis sans accès root.</string>
+</resources>

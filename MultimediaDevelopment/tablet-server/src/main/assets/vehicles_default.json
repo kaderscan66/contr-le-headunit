@@ -1,0 +1,162 @@
+[
+  {
+    "id": "geely-coolray-supermax-2025-2026",
+    "brand": "Geely",
+    "model": "Coolray Super Max",
+    "trim": "SX11 / ac8257_demo (2025-2026)",
+    "year": "2025-2026",
+    "screenResolution": "1920x720",
+    "androidVersion": "Android 9 (API 28)",
+    "headUnitCode": "ac8257 / Simba SuperMax"
+  },
+  {
+    "id": "geely-coolray-new",
+    "brand": "Geely",
+    "model": "Coolray New",
+    "trim": "Flagship / Binyue Cool",
+    "year": "2024-2026",
+    "screenResolution": "1920x720",
+    "androidVersion": "Android 11 (API 30)",
+    "headUnitCode": "Galaxy OS / ECARX"
+  },
+  {
+    "id": "geely-monjaro",
+    "brand": "Geely",
+    "model": "Monjaro",
+    "trim": "Executive 4WD (KX11)",
+    "year": "2024-2026",
+    "screenResolution": "1920x720",
+    "androidVersion": "Android 11 (API 30)",
+    "headUnitCode": "GKUI Triple-Screen"
+  },
+  {
+    "id": "geely-tugella",
+    "brand": "Geely",
+    "model": "Tugella",
+    "trim": "GF Sport (FY11)",
+    "year": "2023-2026",
+    "screenResolution": "1920x720",
+    "androidVersion": "Android 10 (API 29)",
+    "headUnitCode": "GKUI FY11"
+  },
+  {
+    "id": "geely-starray",
+    "brand": "Geely",
+    "model": "Starray",
+    "trim": "GF+ / Exclusive",
+    "year": "2024-2026",
+    "screenResolution": "1920x1080",
+    "androidVersion": "Android 11 (API 30)",
+    "headUnitCode": "Galaxy OS Vertical"
+  },
+  {
+    "id": "geely-emgrand",
+    "brand": "Geely",
+    "model": "Emgrand",
+    "trim": "GS / Sedan",
+    "year": "2023-2026",
+    "screenResolution": "1920x720",
+    "androidVersion": "Android 9/10",
+    "headUnitCode": "GKUI / Simba"
+  },
+  {
+    "id": "changan-cs55-plus",
+    "brand": "Changan",
+    "model": "CS55 Plus",
+    "trim": "Luxury / Flagship",
+    "year": "2023-2026",
+    "screenResolution": "1920x720",
+    "androidVersion": "Android 10/11",
+    "headUnitCode": "InCall OS"
+  },
+  {
+    "id": "changan-cs35-plus",
+    "brand": "Changan",
+    "model": "CS35 Plus",
+    "trim": "Comfort / Luxury",
+    "year": "2023-2026",
+    "screenResolution": "1920x720",
+    "androidVersion": "Android 9/10",
+    "headUnitCode": "InCall OS"
+  },
+  {
+    "id": "changan-cs75-plus",
+    "brand": "Changan",
+    "model": "CS75 Plus",
+    "trim": "GT / Flagship",
+    "year": "2024-2026",
+    "screenResolution": "1920x720",
+    "androidVersion": "Android 11",
+    "headUnitCode": "InCall Dual-Screen"
+  },
+  {
+    "id": "changan-uni-t",
+    "brand": "Changan",
+    "model": "UNI-T",
+    "trim": "Sport / Flagship",
+    "year": "2023-2026",
+    "screenResolution": "1920x720",
+    "androidVersion": "Android 10/11",
+    "headUnitCode": "UNI OS"
+  },
+  {
+    "id": "changan-uni-k",
+    "brand": "Changan",
+    "model": "UNI-K",
+    "trim": "4WD Executive",
+    "year": "2024-2026",
+    "screenResolution": "1920x720",
+    "androidVersion": "Android 11",
+    "headUnitCode": "UNI OS"
+  },
+  {
+    "id": "changan-alsvin",
+    "brand": "Changan",
+    "model": "Alsvin",
+    "trim": "Luxe / DCT",
+    "year": "2023-2026",
+    "screenResolution": "1280x720",
+    "androidVersion": "Android 9",
+    "headUnitCode": "Changan Multimedia"
+  },
+  {
+    "id": "jetour-x70-plus",
+    "brand": "Jetour",
+    "model": "X70 Plus",
+    "trim": "Luxury / 7 Places",
+    "year": "2023-2026",
+    "screenResolution": "1920x720",
+    "androidVersion": "Android 10/11",
+    "headUnitCode": "Jetour OS Dual-10.25"
+  },
+  {
+    "id": "jetour-x90-plus",
+    "brand": "Jetour",
+    "model": "X90 Plus",
+    "trim": "Flagship",
+    "year": "2024-2026",
+    "screenResolution": "1920x720",
+    "androidVersion": "Android 11",
+    "headUnitCode": "Jetour OS Dual-12.3"
+  },
+  {
+    "id": "jetour-dashing",
+    "brand": "Jetour",
+    "model": "Dashing",
+    "trim": "1.6T / Flagship",
+    "year": "2024-2026",
+    "screenResolution": "1920x1080",
+    "androidVersion": "Android 11",
+    "headUnitCode": "Snapdragon 8155 / Jetour"
+  },
+  {
+    "id": "jetour-t2",
+    "brand": "Jetour",
+    "model": "T2 (Traveller)",
+    "trim": "4WD XWD",
+    "year": "2024-2026",
+    "screenResolution": "1920x1200",
+    "androidVersion": "Android 11/12",
+    "headUnitCode": "Snapdragon 8155 / Jetour"
+  }
+]
